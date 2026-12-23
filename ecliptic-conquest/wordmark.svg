@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 124"><defs><linearGradient id="aquaEdge" x2="0.2" y2="1"><stop stop-color="#bcffff"/><stop offset=".4" stop-color="#41defb"/><stop offset="1" stop-color="#147aff"/></linearGradient>
+<linearGradient id="solarEdge" x2=".15" y2="1"><stop stop-color="#ffdd89"/><stop offset=".45" stop-color="#ff9146"/><stop offset="1" stop-color="#f44146"/></linearGradient>
+<linearGradient id="iceType" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".6" stop-color="#eafaff"/><stop offset="1" stop-color="#a0dafa"/></linearGradient>
+<linearGradient id="sunType" x2="0" y2="1"><stop stop-color="#fff1b8"/><stop offset="1" stop-color="#ff9543"/></linearGradient>
+<g id="western">
+  <path d="M54 12H88V80H122V112H54Z" fill="url(#aquaEdge)" stroke="#acfdff"/>
+  <path d="M54 45H88M54 79H88M88 79V112" fill="none" stroke="#041936" opacity=".5"/>
+  <path d="M71 29V95H105" stroke="#e1fbff" stroke-width="1.6" fill="none"/>
+  <circle cx="71" cy="29" r="6" fill="#0b3057" stroke="white"/>
+  <circle cx="71" cy="62" r="3" fill="#ecffff"/>
+  <circle cx="71" cy="95" r="3" fill="#ecffff"/>
+  <circle cx="105" cy="95" r="5" fill="#0c2853" stroke="white"/>
+</g>
+<g id="eastern">
+  <path d="M94 12H162V112H128V44H94Z" fill="url(#solarEdge)" stroke="#ffd390"/>
+  <path d="M128 12V44H162M128 79H162" fill="none" stroke="#5e2031" opacity=".5"/>
+  <path d="M111 29H145V95" stroke="#fffad9" stroke-width="1.6" fill="none"/>
+  <circle cx="111" cy="29" r="4" fill="#60243a" stroke="#fff5ca"/>
+  <circle cx="145" cy="29" r="3" fill="#fffbdc"/>
+  <circle cx="145" cy="62" r="3" fill="#fffbdc"/>
+  <circle cx="145" cy="95" r="6" fill="#55203a" stroke="#fff5ca"/>
+</g>
+<g id="outpostMark">
+  <path d="M108 47 123 62 108 77 93 62Z" fill="#b891ff" stroke="#ffefff" stroke-width="1.4"/>
+  <path d="M108 55V69M101 62H115" stroke="#291555" stroke-width="3"/>
+</g>
+<g id="orbital">
+  <path d="M50 73 C-29 128 38 126 123 83 S248 -2 165 37" stroke="#061127" fill="none" stroke-width="6"/>
+  <path d="M50 73 C-29 128 38 126 123 83 S248 -2 165 37" stroke="#e1faff" fill="none" stroke-width="2.3"/>
+  <path d="M185 24 188 34 198 37 188 40 185 50 182 40 172 37 182 34Z" fill="white"/>
+</g>
+</defs><use href="#western"/><use href="#eastern"/><use href="#outpostMark"/><use href="#orbital"/>
+<svg x="212" y="3" width="425" height="56" preserveAspectRatio="none" aria-hidden="true" viewBox="0 0 423 61"><g fill="url(#iceType)" transform="translate(7 0) skewX(-7)" fill-rule="evenodd"><path transform="translate(0 0)" d="M0 0H48V12H14V21H43V32H14V42H48V54H0Z"/><path transform="translate(61 0)" d="M10 0H48V13H14V41H48V54H10L0 44V10Z"/><path transform="translate(122 0)" d="M0 0H14V41H46V54H0Z"/><path transform="translate(181 0)" d="M0 0H14V54H0Z"/><path transform="translate(208 0)" d="M0 0H42L52 10V29L43 38H14V54H0ZM14 12V26H38V12Z"/><path transform="translate(273 0)" d="M0 0H52V13H33V54H19V13H0Z"/><path transform="translate(338 0)" d="M0 0H14V54H0Z"/><path transform="translate(365 0)" d="M10 0H48V13H14V41H48V54H10L0 44V10Z"/></g></svg>
+<svg x="212" y="65" width="425" height="56" preserveAspectRatio="none" aria-hidden="true" viewBox="0 0 458 61"><g fill="url(#sunType)" transform="translate(7 0) skewX(-7)" fill-rule="evenodd"><path transform="translate(0 0)" d="M10 0H48V13H14V41H48V54H10L0 44V10Z"/><path transform="translate(54 0)" d="M10 0H42L52 10V44L42 54H10L0 44V10ZM14 13V41H38V13Z"/><path transform="translate(112 0)" d="M0 54V0H15L39 31V0H52V54H38L13 22V54Z"/><path transform="translate(170 0)" d="M10 0H42L52 10V44L48 48L58 60H41L36 54H10L0 44V10ZM14 13V41H27L19 31H35L38 35V13Z"/><path transform="translate(228 0)" d="M0 0H14V41H38V0H52V44L42 54H10L0 44V0Z"/><path transform="translate(286 0)" d="M0 0H48V12H14V21H43V32H14V42H48V54H0Z"/><path transform="translate(340 0)" d="M10 0H48V12H14V21H41L50 30V44L40 54H0V42H36V33H9L0 24V10Z"/><path transform="translate(396 0)" d="M0 0H52V13H33V54H19V13H0Z"/></g></svg>
+</svg>

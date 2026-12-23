@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ecliptic Conquest support</title>
+  <meta name="theme-color" content="#050b19">
+  <link rel="stylesheet" href="../conquest.css">
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" class="symbols">
+  <symbol id="save" viewBox="0 0 24 24">
+    <path d="M3 10a9 9 0 1 1 1.6 7M3 4v6h6M12 7v5l3 2"/>
+  </symbol>
+  <symbol id="place" viewBox="0 0 24 24">
+    <path d="M3 3h8v10h10v8H3ZM15 3h6v6h-6Z M3 13h8v8"/>
+  </symbol>
+  <symbol id="daily" viewBox="0 0 24 24">
+    <path d="M5 3h14l1 9-8 9-8-9Z M8 8l4 4 4-4M8 12l4 4 4-4"/>
+  </symbol>
+  <symbol id="audio" viewBox="0 0 24 24">
+    <path d="M3 9h4l5-5v16l-5-5H3Z M16 9a4.5 4.5 0 0 1 0 6 M19 5.5a9 9 0 0 1 0 13"/>
+  </symbol>
+  <symbol id="bug" viewBox="0 0 24 24">
+    <path d="M6 11a6 6 0 0 1 12 0v4a6 6 0 0 1-12 0Z M6 11h12 M12 11v10 M7 3l2 3M17 3l-2 3 M2 7l4 3M2 14h4M2 21l4-4 M22 7l-4 3M22 14h-4M22 21l-4-4"/>
+  </symbol>
+</svg>
+<header>
+  <a href="../support/" class="brand"><img src="../wordmark.svg" alt="Ecliptic Conquest"></a>
+  <nav aria-label="Player resources">
+    <a href="../support/" aria-current="page">Support</a>
+    <a href="../privacy/" >Privacy</a>
+  </nav>
+</header>
+<main>
+  <div class="hero">
+    <span>Player support</span>
+    <h1>How can we help?</h1>
+    <svg class="flight" viewBox="0 0 500 68" aria-hidden="true">
+      <defs>
+        <linearGradient id="trail">
+          <stop stop-color="#7ccfff" stop-opacity="0"/>
+          <stop offset=".55" stop-color="#83e4ff"/>
+          <stop offset="1" stop-color="#fff"/>
+        </linearGradient>
+        <path id="star" d="M0 -7Q1 -1 6 0Q1 1 0 7Q-1 1 -6 0Q-1 -1 0 -7" fill="#ffe5a2"/>
+      </defs>
+      <path d="M2 11Q165 75 363 30" fill="none" stroke="url(#trail)" stroke-width="1.6" stroke-dasharray="3 6" stroke-linecap="round"/>
+      <path d="M335 36Q406 22 475 7" stroke="#8ed4ff" stroke-opacity=".4" fill="none" stroke-dasharray="2 6"/>
+      <use href="#star" x="110" y="39"/><use href="#star" x="240" y="46"/><use href="#star" x="456" y="11"/>
+      <g class="ship">
+        <path d="M254 45Q299 44 358 28L362 33Q301 45 254 45" fill="url(#trail)"/>
+        <g transform="translate(374 27) rotate(76)">
+          <path d="M0 -22L16 14L0 8L-16 14Z" fill="#81eaff" stroke="#c2fbff"/>
+          <path d="M0 -21V8L-15 13Z" fill="#edfaff"/>
+          <path d="M0 -8L8 10L0 6L-8 10Z" fill="#073977"/>
+          <path d="M-4 12L0 11L4 12L0 22Z" fill="#ffc268"/>
+        </g>
+      </g>
+    </svg>
+  </div>
+  <section aria-label="Common questions" class="questions">
+<details class="save">
+<summary><svg aria-hidden="true"><use href="#save"/></svg>Where did my game go?</summary>
+<p>On the main menu, tap <strong>Continue</strong> for your campaign or <strong>Daily</strong> for your challenge. They save separately. Choosing <strong>Start game</strong> in New game replaces an unfinished campaign. The tutorial and practice turn leave your campaign alone.</p>
+<p>Your progress stays on this device. Deleting the app removes local saves and unlocks. There is no server copy I can restore. If the game stops responding, try closing and reopening it before you consider reinstalling.</p>
+</details>
+<details class="place">
+<summary><svg aria-hidden="true"><use href="#place"/></svg>Why can’t I place this system?</summary>
+<p>You need enough credits to pay the full price before you can collect a star bonus. Try rotating or flipping the system and check that every square is empty. Tap the star in the top bar for a hint. You can change the suggested move before you commit.</p>
+</details>
+<details class="daily">
+<summary><svg aria-hidden="true"><use href="#daily"/></svg>How do I unlock Daily?</summary>
+<p>Reach Admiral at 1,100 XP. Both wins and losses earn XP in campaigns. Open <strong>Imperial Archives → Ranks and unlocks</strong> to check your progress. You get one attempt per UTC day. Finish any pending challenge before starting a new one.</p>
+</details>
+<details class="audio">
+<summary><svg aria-hidden="true"><use href="#audio"/></svg>Where are the sound and motion controls?</summary>
+<p>Tap the gear on the main menu for music, sound effects and reduced motion. During a campaign, open <strong>Game menu → Settings</strong>. Tap the route during a flight to skip the animation and keep the rewards.</p>
+</details>
+<details class="bug">
+<summary><svg aria-hidden="true"><use href="#bug"/></svg>How do I report a bug?</summary>
+<p>For a bug, please include your iPhone model, iOS version, game mode and what you tapped just before the problem. A screenshot can help. Please crop out personal details and pilot names. Never send a password or verification code.</p>
+</details>
+</section>
+<section class="contact">
+<h2 id="still-need-a-hand">Still need a hand?</h2>
+<p>I read support mail personally. Replies may take a few days.</p>
+<p><a href="mailto:eclipticconquest@icloud.com">eclipticconquest@icloud.com</a></p>
+</section>
+</main>
+<footer>
+  <span><img src="../pi.svg" alt="">FINITE APPROXIMATIONS OF PIE</span>
+  <a href="../privacy/">Privacy policy</a>
+</footer>
+</body>
+</html>

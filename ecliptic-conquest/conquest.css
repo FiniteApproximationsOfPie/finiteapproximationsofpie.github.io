@@ -6,7 +6,7 @@ body::before{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:max(8
 a{color:var(--ice);text-underline-offset:4px}
 a:hover{color:white}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-header,nav,footer,footer span,.brand{display:flex;align-items:center}
+header,nav,footer,footer .studio,.brand{display:flex;align-items:center}
 header,footer{justify-content:space-between}
 header{width:min(88%,1140px);margin:auto;padding-top:30px}
 .brand{width:clamp(170px,19vw,228px);min-height:44px}
@@ -54,9 +54,9 @@ h2{font-size:26px;line-height:1.24;letter-spacing:-.025em}
 .policy p+p{margin-top:18px}
 .policy .headerlink{display:none}
 footer{padding:28px 0 38px;gap:16px;color:#adbfdd}
-footer span{font-size:10px;letter-spacing:.14em;font-weight:650;gap:10px}
+footer .studio{display:flex;color:inherit;font-size:10px;letter-spacing:.14em;font-weight:650;gap:10px}
 footer img{width:40px;aspect-ratio:1;border-radius:50%}
-footer a{font-size:14px;white-space:nowrap}
+footer a:not(.studio){font-size:14px;white-space:nowrap}
 @media(hover:hover){
   summary:hover{background:#87bdff0d}
   summary:hover svg{transform:scale(1.1)}
@@ -96,7 +96,7 @@ footer a{font-size:14px;white-space:nowrap}
   .contact p:last-child{max-width:100%}
   .contact a{gap:6px;padding:10px 12px;font-size:15px}
   footer{padding:18px 0 26px}
-  footer span{font-size:9px;max-width:177px;letter-spacing:.1em}
+  footer .studio{font-size:9px;max-width:177px;letter-spacing:.1em}
   footer img{width:32px}
 }
 

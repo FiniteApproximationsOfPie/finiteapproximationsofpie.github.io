@@ -22,10 +22,10 @@ nav a:last-child{color:var(--mint)}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(#76c0d453 1px,transparent 1px) 50% 50% / 23px 23px;mask-image:radial-gradient(ellipse 43% 64% at 76% 50%,#000,transparent)}
 .label{font:600 12px ui-monospace,Menlo,monospace;letter-spacing:.15em;text-transform:uppercase;color:var(--mint);gap:13px}
 .label i{width:8px;height:8px;transform:rotate(45deg);background:#ef6844;box-shadow:9px -9px #ffa049,18px -18px #ffdf81,27px -27px #65d1c6;margin-right:40px}
-h1,#studio h2{font:normal clamp(45px,6.75vw,88px)/.98 Georgia,"Times New Roman",serif;letter-spacing:-.055em}
+h1{font:normal clamp(45px,6.75vw,88px)/.98 Georgia,"Times New Roman",serif;letter-spacing:-.055em}
 h1{margin:24px 0 22px}
 em{color:var(--gold);font-weight:normal}
-.lede,#studio p{color:var(--muted);font-size:clamp(17px,1.45vw,20px);max-width:39ch}
+.lede{color:var(--muted);font-size:clamp(17px,1.45vw,20px);max-width:39ch}
 .action{width:fit-content;margin-top:28px;gap:24px;padding:13px 21px;color:#18192b;background:var(--gold);border-radius:10px;font-weight:700;text-decoration:none;font-size:16px}
 .action:hover{background:#ffe5ae;color:#111832}
 .action span{font-size:22px;line-height:1}
@@ -40,7 +40,7 @@ figure{text-align:center;position:relative}
 .pie span::before{content:"";position:absolute;inset:0;background:white;clip-path:polygon(50% 0,55% 41%,92% 50%,56% 56%,50% 100%,44% 56%,8% 50%,45% 41%)}
 figure button{background:none;border:0;color:#bdcce4;font:500 14px system-ui;gap:9px;margin:0 auto;cursor:pointer;padding:0 12px}
 figure button svg{color:var(--mint)}
-#game{scroll-margin-top:20px}
+#game{scroll-margin-top:20px;margin-bottom:clamp(38px,5.6vw,86px)}
 .feature{background:linear-gradient(90deg,transparent 15%,#060c1b55 34%,#060c1bd1 50%,#060c1b94),url('ecliptic-conquest/sky.jpg') 50% 32%/cover;border:1px solid var(--line);border-radius:26px;overflow:hidden}
 .feature>div{width:57%;margin-left:auto;padding:clamp(36px,5vw,74px) 6% clamp(30px,4.4vw,62px) 0}
 .feature h2{width:min(94%,404px);margin:22px 0}
@@ -48,10 +48,6 @@ figure button svg{color:var(--mint)}
 .feature a{display:inline-flex;align-items:center;min-height:44px;gap:7px;font-weight:650;margin:12px 22px 0 0;color:var(--gold)}
 .feature a:last-child{font-size:15px;color:var(--muted)}
 .feature a:hover{color:white}
-#studio{display:grid;grid-template-columns:43% 1fr;padding:clamp(52px,7vw,100px) 0}
-#studio h2{font-size:clamp(42px,5.4vw,76px)}
-#studio p{max-width:48ch}
-#studio p+p{margin-top:12px}
 footer{gap:26px;flex-wrap:wrap;border-top:1px solid var(--line);padding:20px 0 29px;color:var(--muted)}
 footer span{font:italic 19px Georgia,serif;margin-right:auto;color:var(--gold)}
 footer a{font-size:14px}
@@ -82,8 +78,6 @@ footer a{font-size:14px}
   .feature p:not(.label){font-size:16px}
   .feature h2{width:100%;margin:16px 0}
   .feature a{font-size:15px;margin:8px 12px 0 0}
-  #studio{display:block;padding:40px 0}
-  #studio h2{margin-bottom:18px}
   footer{column-gap:20px;row-gap:6px}
   footer span{width:100%}
 }

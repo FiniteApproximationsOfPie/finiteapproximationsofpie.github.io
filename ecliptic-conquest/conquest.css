@@ -55,7 +55,7 @@ h2{font-size:26px;line-height:1.24;letter-spacing:-.025em}
 .policy .headerlink{display:none}
 footer{padding:28px 0 38px;gap:16px;color:#adbfdd}
 footer span{font-size:10px;letter-spacing:.14em;font-weight:650;gap:10px}
-footer img{width:40px}
+footer img{width:40px;aspect-ratio:1;border-radius:50%}
 footer a{font-size:14px;white-space:nowrap}
 @media(hover:hover){
   summary:hover{background:#87bdff0d}

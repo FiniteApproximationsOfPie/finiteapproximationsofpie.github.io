@@ -1,0 +1,94 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--paper:#fff3db;--gold:#ffd37c;--mint:#7cdcd0;--line:#a1b8da35;--muted:#becbe2}
+body{margin:0;background:#0a0f22;color:var(--paper);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:.26em}
+a:hover,button:hover{color:var(--gold)}
+:focus-visible{outline:3px solid var(--mint);outline-offset:5px}
+h1,h2,p,figure{margin:0}
+img{display:block;max-width:100%;height:auto}
+[hidden]{display:none!important}
+header,main,footer{width:min(88%,1130px);margin:auto}
+header,nav,.home,.label,.action,button,footer{display:flex;align-items:center}
+header{padding:22px 0;justify-content:space-between;border-bottom:1px solid var(--line)}
+nav{gap:37px}
+header a,footer a,button{font-size:15px;font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:6px}
+nav a:last-child{color:var(--mint)}
+.home{gap:10px}
+.home span{font:900 31px/.95 "Avenir Next",system-ui,sans-serif;letter-spacing:-.045em;text-align:center}
+.home small{display:block;font-size:8px;letter-spacing:.002em;line-height:1.55}
+.skip{position:fixed;top:-10em;z-index:4}
+.skip:focus{top:5px;left:10px;padding:10px;background:#0a0f22}
+.hero{display:grid;grid-template-columns:54% 46%;align-items:center;padding:clamp(42px,5.6vw,86px) 0;position:relative}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(#76c0d453 1px,transparent 1px) 50% 50% / 23px 23px;mask-image:radial-gradient(ellipse 43% 64% at 76% 50%,#000,transparent)}
+.label{font:600 12px ui-monospace,Menlo,monospace;letter-spacing:.15em;text-transform:uppercase;color:var(--mint);gap:13px}
+.label i{width:8px;height:8px;transform:rotate(45deg);background:#ef6844;box-shadow:9px -9px #ffa049,18px -18px #ffdf81,27px -27px #65d1c6;margin-right:40px}
+h1,#studio h2{font:normal clamp(45px,6.75vw,88px)/.98 Georgia,"Times New Roman",serif;letter-spacing:-.055em}
+h1{margin:24px 0 22px}
+em{color:var(--gold);font-weight:normal}
+.lede,#studio p{color:var(--muted);font-size:clamp(17px,1.45vw,20px);max-width:39ch}
+.action{width:fit-content;margin-top:28px;gap:24px;padding:13px 21px;color:#18192b;background:var(--gold);border-radius:10px;font-weight:700;text-decoration:none;font-size:16px}
+.action:hover{background:#ffe5ae;color:#111832}
+.action span{font-size:22px;line-height:1}
+figure{text-align:center;position:relative}
+.diagram{position:relative;aspect-ratio:1;margin:auto;width:100%;max-width:494px}
+.diagram svg{width:100%;height:100%}
+.diagram text{fill:#96becf;letter-spacing:.28em;font:12px Menlo,monospace}
+.pie{position:absolute;inset:11%;border-radius:50%;background:#0a0f22}
+.pie img,.pie canvas{width:100%;height:auto;display:block;mask-image:radial-gradient(circle closest-side,black 94%,transparent 100%)}
+.pie canvas{position:absolute;inset:0}
+.pie span{position:absolute;left:81%;top:66%;width:29%;aspect-ratio:1;opacity:0;filter:drop-shadow(0 0 10px #aceaff)}
+.pie span::before{content:"";position:absolute;inset:0;background:white;clip-path:polygon(50% 0,55% 41%,92% 50%,56% 56%,50% 100%,44% 56%,8% 50%,45% 41%)}
+figure button{background:none;border:0;color:#bdcce4;font:500 14px system-ui;gap:9px;margin:0 auto;cursor:pointer;padding:0 12px}
+figure button svg{color:var(--mint)}
+#game{scroll-margin-top:20px}
+.feature{background:linear-gradient(90deg,transparent 15%,#060c1b55 34%,#060c1bd1 50%,#060c1b94),url('ecliptic-conquest/sky.jpg') 50% 32%/cover;border:1px solid var(--line);border-radius:26px;overflow:hidden}
+.feature>div{width:57%;margin-left:auto;padding:clamp(36px,5vw,74px) 6% clamp(30px,4.4vw,62px) 0}
+.feature h2{width:min(94%,404px);margin:22px 0}
+.feature p:not(.label){font-size:18px;line-height:1.52;max-width:43ch;color:#eef4ff;margin:10px 0}
+.feature a{display:inline-flex;align-items:center;min-height:44px;gap:7px;font-weight:650;margin:12px 22px 0 0;color:var(--gold)}
+.feature a:last-child{font-size:15px;color:var(--muted)}
+.feature a:hover{color:white}
+#studio{display:grid;grid-template-columns:43% 1fr;padding:clamp(52px,7vw,100px) 0}
+#studio h2{font-size:clamp(42px,5.4vw,76px)}
+#studio p{max-width:48ch}
+#studio p+p{margin-top:12px}
+footer{gap:26px;flex-wrap:wrap;border-top:1px solid var(--line);padding:20px 0 29px;color:var(--muted)}
+footer span{font:italic 19px Georgia,serif;margin-right:auto;color:var(--gold)}
+footer a{font-size:14px}
+@media(max-width:880px){
+  .feature>div{width:60%;padding-right:4%}
+  .label{font-size:11px;letter-spacing:.09em}
+  nav{gap:22px}
+}
+@media(max-width:700px){
+  header,main,footer{width:min(90%,500px)}
+  header{padding:12px 0}
+  nav{gap:16px}
+  nav a{font-size:14px}
+  .home img{width:39px}
+  .home span{display:none}
+  .hero{display:flex;flex-direction:column;padding:38px 0 30px;text-align:center}
+  .hero::before{mask-image:radial-gradient(ellipse 65% 33% at 50% 72%,black,transparent)}
+  .intro{display:contents}
+  .label,.action{justify-content:center}
+  h1{font-size:clamp(41px,12vw,63px);margin:15px 0 0}
+  .lede{order:2;font-size:17px;max-width:34ch}
+  .action{order:3;margin-top:18px;font-size:15px}
+  figure{width:min(76vw,305px);margin:10px auto 19px}
+  figure button{margin-top:-5px}
+  .feature{background-position:0 0;background-size:100% 100%,auto 300px;background-image:linear-gradient(transparent,#080f20 250px),url('ecliptic-conquest/sky.jpg');background-repeat:no-repeat;background-color:#080f20;border-radius:18px}
+  .feature>div{width:100%;padding:163px 6% 23px}
+  .feature .label{justify-content:start;color:#adfff4}
+  .feature p:not(.label){font-size:16px}
+  .feature h2{width:100%;margin:16px 0}
+  .feature a{font-size:15px;margin:8px 12px 0 0}
+  #studio{display:block;padding:40px 0}
+  #studio h2{margin-bottom:18px}
+  footer{column-gap:20px;row-gap:6px}
+  footer span{width:100%}
+}
+@media(prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  .complete span{animation:glint .56s .09s ease-in-out both}
+  @keyframes glint{0%{opacity:0;transform:translate(-50%,-50%) rotate(-32deg) scale(.05)}35%{opacity:1;transform:translate(-50%,-50%) rotate(-8deg) scale(1)}100%{opacity:0;transform:translate(-50%,-50%) rotate(21deg) scale(0)}}
+}

@@ -1,9 +1,75 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=/ecliptic-conquest/support/">
-<link rel="icon" type="image/png" href="/ecliptic-conquest/pie.png">
-<title>FINITE APPROXIMATIONS OF PIE</title>
-<a href="/ecliptic-conquest/support/">Ecliptic Conquest support</a>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0f22">
+<title>Finite Approximations of Pie | Independent game studio</title>
+<meta name="description" content="Finite Approximations of Pie is an independent game studio making Ecliptic Conquest, an offline strategy game for iPhone.">
+<link rel="canonical" href="https://finiteapproximationsofpie.github.io/">
+<link rel="icon" type="image/png" href="ecliptic-conquest/pie.png">
+<link rel="stylesheet" href="studio.css">
+<script src="studio.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#game">Skip to the game</a>
+<header>
+  <a href="./" class="home" aria-label="Finite Approximations of Pie home"><img src="ecliptic-conquest/pie.png" alt="" width="50" height="50"><span>FINITE<small>APPROXIMATIONS OF PIE</small></span></a>
+  <nav aria-label="Main"><a href="#game">Game</a><a href="#studio">Studio</a><a href="ecliptic-conquest/support/">Support <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main>
+  <section class="hero" aria-labelledby="name">
+    <div class="intro">
+      <p class="label"><i></i>Independent game studio</p>
+      <h1 id="name">Finite <br>Approximations <br><em>of Pie</em></h1>
+      <p class="lede">I make strategy games you can play on your own or pass across the table.</p>
+      <a class="action" href="#game">Meet Ecliptic Conquest <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure>
+      <div class="diagram">
+        <svg viewBox="0 0 500 500" aria-hidden="true">
+          <defs>
+            <path id="digit-ring" d="M250 23a227 227 0 1 1-.1 0"/>
+            <path id="star" d="M0-11Q1-1 9 0Q1 1 0 11Q-1 1-9 0Q-1-1 0-11" fill="currentColor"/>
+          </defs>
+          <g fill="none" stroke="#94bed2">
+            <circle cx="250" cy="250" r="219" opacity=".35" stroke-dasharray="1 7"/>
+            <path d="M250 35 465 250 250 465 35 250Z" opacity=".22"/>
+            <path d="m250 35 186 108v214L250 465 64 357V143Z" opacity=".30"/>
+            <circle cx="250" cy="250" r="215" opacity=".45"/>
+            <path d="M10 250h480M250 10v480" opacity=".23" stroke-dasharray="4 7"/>
+          </g>
+          <g fill="#68dacf">
+            <circle cx="35" cy="250" r="4"/><circle cx="436" cy="143" r="4"/><circle cx="250" cy="465" r="4"/>
+          </g>
+          <g fill="#ffad61"><circle cx="64" cy="143" r="4"/><circle cx="465" cy="250" r="4"/><circle cx="64" cy="357" r="4"/></g>
+          <text dy="-6"><textPath href="#digit-ring" startOffset="2%">3.14159265358979323846…</textPath></text>
+          <g color="#ffcf72"><use href="#star" x="65" y="75"/><use href="#star" x="440" y="393"/></g>
+          <g color="#b5fcf0"><use href="#star" x="103" y="412"/></g>
+        </svg>
+        <div class="pie"><img id="art" src="ecliptic-conquest/pie.png" width="500" height="500" alt="The Greek letter pi baked into a golden pie in a striped tin"><canvas width="500" height="500" hidden></canvas><span aria-hidden="true"></span></div>
+      </div>
+      <button type="button" hidden><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></svg>Replay with sound</button>
+    </figure>
+  </section>
+  <section id="game" aria-label="Featured game">
+    <div class="feature">
+      <div>
+        <p class="label">In development&nbsp; / &nbsp;iPhone</p>
+        <h2><img src="ecliptic-conquest/wordmark.svg" alt="Ecliptic Conquest"></h2>
+        <p>That star system fits perfectly. But if you claim it, will your rival reach the next outpost first?</p>
+        <p>Build an empire one shape at a time. Play offline against Nova or share one iPhone with a friend.</p>
+        <a href="ecliptic-conquest/support/">Game support <span aria-hidden="true">↗</span></a>
+        <a href="ecliptic-conquest/privacy/">Privacy policy</a>
+      </div>
+    </div>
+  </section>
+  <section id="studio" aria-labelledby="about">
+    <h2 id="about">Why <em>Pie?</em></h2>
+    <div><p>Write down as many digits of π as you like. You’ll always have room for one more.</p>
+    <p>That’s how I build games, too. I try a rule, play a few rounds, then change one small thing and see what happens. Even the pie starts as just 36 pixels.</p></div>
+  </section>
+</main>
+<footer><span>Finite Approximations of Pie</span><a href="https://github.com/FiniteApproximationsOfPie">GitHub ↗</a><a href="ecliptic-conquest/support/">Support</a><a href="ecliptic-conquest/privacy/">Privacy</a></footer>
+</body>
 </html>
